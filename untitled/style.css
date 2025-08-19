@@ -1,0 +1,129 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.dashboard-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.dashboard-header {
+    background-color: #fff;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.dashboard-header h1 {
+    margin: 0;
+    color: #444;
+}
+
+.main-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.kpi-cards {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.kpi-card {
+    text-align: center;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    flex: 1;
+}
+
+.kpi-card h3 {
+    margin: 0 0 10px;
+    font-size: 1em;
+    color: #555;
+}
+
+.kpi-card p {
+    font-size: 2.5em;
+    font-weight: bold;
+    margin: 0;
+    color: #007bff;
+}
+
+.chart-section {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.chart-container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    flex: 1;
+    min-width: 300px; /* Garante que os gráficos não fiquem muito pequenos */
+}
+
+.chart-section.bar-chart .chart-container {
+    flex-grow: 1;
+}
+
+.table-section {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    overflow-x: auto;
+}
+
+.table-section h2 {
+    margin-top: 0;
+    color: #444;
+}
+
+#tabela-inventario {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#tabela-inventario th,
+#tabela-inventario td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    white-space: nowrap;
+}
+
+#tabela-inventario thead th {
+    background-color: #007bff;
+    color: white;
+    text-transform: uppercase;
+    font-size: 0.8em;
+}
+
+#tabela-inventario tbody tr:nth-child(even) {
+    background-color: #f8f8f8;
+}
+
+#tabela-inventario tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .kpi-cards, .chart-section {
+        flex-direction: column;
+    }
+}

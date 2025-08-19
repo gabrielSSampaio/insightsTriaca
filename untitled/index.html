@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Inventário</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="dashboard-container">
+    <header class="dashboard-header">
+        <h1>DASHBOARD</h1>
+    </header>
+
+    <div class="main-content">
+        <div class="kpi-cards">
+            <div class="card kpi-card">
+                <h3>Total Dispositivos</h3>
+                <p id="total-dispositivos"></p>
+            </div>
+            <div class="card kpi-card">
+                <h3>Dispositivos Online</h3>
+                <p id="online-dispositivos"></p>
+            </div>
+            <div class="card kpi-card">
+                <h3>Dispositivos Offline</h3>
+                <p id="offline-dispositivos"></p>
+            </div>
+        </div>
+
+        <div class="chart-section pizza-charts">
+            <div class="chart-container">
+                <canvas id="dispositivosPorFabricanteChart"></canvas>
+            </div>
+            <div class="chart-container">
+                <canvas id="dispositivosPorTipoChart"></canvas>
+            </div>
+        </div>
+
+        <div class="chart-section bar-chart">
+            <div class="chart-container full-width">
+                <canvas id="dispositivosPorLocalizacaoChart"></canvas>
+            </div>
+        </div>
+
+        <div class="table-section">
+            <h2>Inventário de Switches</h2>
+            <table id="tabela-inventario">
+                <thead>
+                <tr>
+                    <th>REGISTRO</th>
+                    <th>DATA</th>
+                    <th>HORA</th>
+                    <th>HOSTNAME</th>
+                    <th>IP</th>
+                    <th>MAC</th>
+                    <th>MARCA</th>
+                    <th>MODELO</th>
+                    <th>NÚMERO DE SÉRIE</th>
+                    <th>VERSÃO</th>
+                    <th>LOCALIZAÇÃO</th>
+                </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
